@@ -104,3 +104,18 @@
 #         add += matrix[row][col] 
 # print(add)    
 
+# row=int(input("Enter the no .of rows:"))
+# col=int(input("Enter the no .of col:"))
+
+# matrix=[]
+# for i in range(row):
+#     lst=[]
+#     for j in range(col):
+#         element=int(input(f"enter element at {i,j} :"))
+#         lst.append(element)
+#     matrix.append(lst)
+
+# for i in range(row):
+#     for j in range(col):
+#         print(matrix[i][j],end=" ")
+#     print()    
