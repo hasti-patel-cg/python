@@ -68,9 +68,41 @@
 dic={"Asha": 101, "Ravi": 102, "Mina": 103}
 dic1={}
 for i,j in dic.items():
-    d
+    print((f"{j} : {i}"))
 
+
+
+
+#     print(dic1,end=" ")
 # que=14
+
+
+
+# que=15
+# student={"Sales": ["Asha", "Ravi"], "Tech": ["Mina", "Ravi"]}
+
+# output={}
+# for key,value in student.items():
+#     for name in value:
+#         if name not in output:
+#             output[name]=[]
+#         output[name].append(key)
+
+# for key,value in sorted(output.items()):
+#     print(f"{key}:{",".join(value)}")            
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -100,37 +132,5 @@ for i,j in dic.items():
 
 
 
-# Dic={}
-# print(Dic)
-# dic=dict(name="Hasti",age=19)
-# print(dic)
-# person={"name":"hasti","age":18,1:"hello"}
-# person.update({"age": 23, "course": "Python"})
-# print(person)
-# print(person["name"])
-
-# print(person.get("grade"))              
-# print(person.get("grade", "KeyError"))
-
-# person={"name":"hasti","age":18,1:"hello"}
-# person.update({"course":["python",{"marks":92}]})
-
-# print(person)
-# print(person["course"][1]["marks"])
-# print(person.pop("abcde","missing key"))
-# print(person.pop("course","missing key"))
-# del person["name"]
-# print(person.popitem())
-# person.clear()
-# print(person)
-
-# for key in person:
-#     print(key)
-
-# for value in person.values():
-#     print(value)
-
-# for key, value in person.items():
-#     print(key, value)
 
 
