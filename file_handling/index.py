@@ -64,4 +64,53 @@
 # with open("file_handling/destination.txt", "w", encoding="utf-8") as file:
 #     file.writelines(['Learning Python\n', '\n', 'File handling is useful'])
       
-# que=10
+# que=11
+
+# with open("file_handling/numbers.txt", "r", encoding="utf-8") as file:
+#     for i in file:
+#         num = int(i.strip())
+
+#         if num % 2 == 0:
+#             print(num)
+
+#             with open("file_handling/even.txt", "a", encoding="utf-8") as f:
+#                 f.write(str(num) + "\n")
+
+#         else:
+#             with open("file_handling/odd.txt", "a", encoding="utf-8") as f:
+#                 f.write(str(num) + "\n") 
+
+# que=12
+
+# with open("file_handling/raw.txt", "r", encoding="utf-8") as file:
+#     line= file.readlines()
+# with open("file_handling/clean.txt", "w", encoding="utf-8") as file:
+
+#     for lines in line:
+#         if lines.strip():
+#            file.write(lines)
+            
+
+# que=13
+
+
+
+# que=14
+ 
+# with open("file_handling/marks1.txt", "r", encoding="utf-8") as file:
+#     line= file.readlines()
+     
+# with open("file_handling/result.txt", "w", encoding="utf-8") as file:
+#     for i in line:
+#         if i:
+#             name,marks=i.split()
+
+#             if int(marks)>=40:
+#                 file.write(name+" pass\n")
+#             else:
+#                 file.write(name+" Fail\n")
+
+
+# que=15
+
+  
